@@ -80,15 +80,15 @@ Project Outcome: The analysis explored whether naturally occurring patterns coul
 
 <br> <br> 
 
-### Project #6: 
+### Project #6: TRUST ME, I’M A DOCTOR (OR AN INFLUENCER): A DATA-DRIVEN INVESTIGATION INTO THE POWER OF PERSUASION AND CONSUMER PURCHASING BEHAVIOUR
 
 Business description: 
 
-Goal: 
+Goal: To identify the most effective marketing approach for MetaBalance by evaluating consumer responses, purchasing behaviour and revenue performance between a doctor-led and YouTube influencer-led advertisement.
 
 | Project | Tools & Libraries | Project Type  | Algorithms | Data Source |
 | --- | --- | --- | --- | --- |
-| TBC | TBC| A/B Testing | TBC| TBC|
+| Malvica Health - marketing MetaBalance | Python, Pandas, NumPy, SciPy, Matplotlib, Seaborn| A/B Testing | Hypothesis Testing, Two-Sample Statistical Tests, Conversion Rate Analysis, Treatment Effect Estimation| Synthetic Data |
 
 Project Outcome: 
 
