@@ -88,7 +88,7 @@ Goal: To identify the most effective marketing approach for MetaBalance by evalu
 
 | Project | Tools & Libraries | Project Type  | Algorithms | Data Source |
 | --- | --- | --- | --- | --- |
-| Malvica Health - marketing MetaBalance | Python, Pandas, NumPy, SciPy, Matplotlib, Seaborn| A/B Testing | Hypothesis Testing, Two-Sample Statistical Tests, Conversion Rate Analysis, Treatment Effect Estimation| Synthetic Data |
+| [Malvica Health - marketing MetaBalance](https://github.com/mkanki/MALVICA_HEALTH_AB_TESTING.git) | Python, Pandas, NumPy, SciPy, Matplotlib, Seaborn| A/B Testing | Hypothesis Testing, Two-Sample Statistical Tests, Conversion Rate Analysis, Treatment Effect Estimation| Synthetic Data |
 
 Project Outcome: 
 
