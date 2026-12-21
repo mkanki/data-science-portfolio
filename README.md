@@ -28,11 +28,7 @@ Goal: To evaluate the performance of different machine learning classification a
 | --- | --- | --- | --- | --- |
 | [Diabetes risk prediction](https://github.com/mkanki/DIABETES_PREDICTION.git) | Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn | Supervised Machine Learning – Classification | 	Decision Tree, Random Forest, SVM, KNN, Stacking | Synthetic Data|
 
-Project Outcome: 
-- best algorithm, did stacking improve performance, outcomes of feature importance
-- Model performance: [Best-performing model] achieved the strongest results, with [metric, e.g. AUC of X, recall of X]. The meta-model [outperformed / performed comparably to / did not outperform] the individual algorithms, suggesting [brief interpretation].
-Risk factors: Traditional factors such as [e.g. age, BMI, blood pressure] remained strong predictors. Non-traditional factors such as [e.g. diet, socioeconomic status, physical activity, environmental factors] [added predictive value / improved performance by X].
-Generalisability: Performance [was consistent / varied] across countries, with [notable pattern, e.g. weaker results in countries with limited data].
+Project Outcome: Of the four machine learning classification algorithms evaluated, Support Vector Machine (SVM) demonstrated the strongest overall predictive performance across the classification metrics. Model performance was further improved through stacking, highlighting the potential benefits of developing a meta-model to improve diabetes risk prediction. Several factors were identified as being associated with diabetes outcomes, including physical activity indicators, HbA1c levels, age, fat mass, body fat percentage, genetic predisposition and blood pressure. However, several non-traditional risk factors, including dietary habits, socioeconomic circumstances and environmental factors, were not identified as significant predictors of diabetes outcomes within the evaluated models. This highlights the need for further investigation into the potential contribution of these factors and whether their predictive value may be influenced by dataset limitations, measurement methods or interactions with other risk factors.
 
 <br> <br> 
 
