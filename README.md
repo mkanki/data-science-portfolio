@@ -18,9 +18,9 @@ Project Outcome: A series of classification models were evaluated to investigate
 
 ### Project #2: EARLY DIABETES RISK PREDICTION IN HIGH-BURDEN COUNTRIES: A COMPARATIVE ANALYSIS OF CLASSIFICATION MODELS
 
-Business description: The potential of machine learning for the early prediction of diabetes has been expanding over the last decade. However, the International Diabetes Federation (IDF) recognise that many existing predictive models are predominantly developed using Western and European populations. To address this undercoverage bias, our team of data scientists investigated early diabetes risk prediction across the top 10 high-burden countries such as India, Brazil, Mexico, Egypt, among others. 
+Business description: The potential applications of machine learning for the early prediction of diabetes have expanded over the past decade. However, the International Diabetes Federation (IDF) recognises that many existing predictive models have predominantly been developed using data from Western and European populations. To address this population underrepresentation bias, our team of data scientists investigated early diabetes risk prediction across 10 countries with a high burden of diabetes, including India, Brazil, Mexico and Egypt.
 
-Goal: To evaluate the performance of different machine learning classification algorithms and a meta-model in predicting diabetes risk across the top ten high-burden countries. Also, to explore a variety of traditional and non-traditional risk factors to develop a more inclusive and generalisable approach to reliably predict developing diabetes and supporting earlier intervention across many populations.
+Goal: To evaluate the performance of different machine learning classification algorithms and a meta-model in predicting diabetes risk across the 10 countries with the highest diabetes burden. Additionally, to investigate a range of traditional and non-traditional risk factors to develop a more inclusive and generalisable approach to predicting diabetes risk and supporting earlier intervention across diverse populations.
 
 | Project | Tools & Libraries | Project Type  | Algorithms | Data Source |
 | --- | --- | --- | --- | --- |
@@ -38,22 +38,21 @@ Generalisability: Performance [was consistent / varied] across countries, with [
 
 Business description: The Alfred Hospital (Melbourne, Victoria) has approached our data science team to investigate the use of machine learning to predict patient readmission within 30 days of hospital discharge, and to identify which key demographic factors and health indicators are contributing most to readmission.
 
-Goal: To develop and optimise a classification model that can predict the risk of hospital readmission within 30 days of discharge, and identify the characteristics of individuals at higher risk. 
+Goal: To optimise a machine learning classification model to predict the risk of hospital readmission within 30 days of discharge and identify the demographic and clinical characteristics associated with a higher risk of readmission.
 
 | Project | Tools & Libraries | Project Type  | Algorithms | Data Source |
 | --- | --- | --- | --- | --- |
 | [Hospital Readmission Risk](https://github.com/mkanki/HOSPITAL_READMISSION_RISK.git) | Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn | Supervised Machine Learning – Classification | Logistic regression, Random forest, Boosting | Kaggle Dataset|
 
-Project Outcome: 
-Although multiple iterations of supervised classification models were developed, tuned, and tested, this investigation did not produce a model capable of reliably predicting 30-day hospital readmissions. Alternative machine learning algorithms, more diverse datasets and additional clinical, demographic and behavioural variables should be tested to improve predictive performance and model generalisability. Further exploration is required before machine learning can reliably support clinical decision-making regarding discharge planning and reducing preventable hospital readmissions.
+Project Outcome: Although multiple iterations of supervised classification models were tuned and tested, this investigation did not produce a model capable of reliably predicting 30-day hospital readmissions. Alternative machine learning algorithms, diverse datasets, and additional clinical, demographic and behavioural variables should be tested to improve predictive performance and model generalisability. Further research is also required before machine learning can reliably support clinical decision-making, particularly in relation to discharge planning and the prevention of avoidable hospital readmissions.
 
 <br> <br> 
 
 ### Project #4: PREDICTING STUDENT ACADEMIC PERFORMANCE IN THE DIGITAL AGE
 
-Business description: The Australian Curriculum, Assessment and Reporting Authority (ACARA) have requested data science services to investigate the relationship between student performance and a range of demographic, environmental and behavioural factors using machine learning and data modelling. Specifically, they aim to explore the influence of access to digital devices and educational resources, attention fragmentation, sleep behaviours and general demographics on academic achievement to gain insights to support evidence-based educational strategies and improve learning outcomes.
+Business description: The Australian Curriculum, Assessment and Reporting Authority (ACARA) has requested data science services to investigate the relationship between student performance and a range of demographic, environmental and behavioural factors. Specifically, ACARA aims to explore the influence of access to digital devices and educational resources, attention fragmentation, sleep behaviours and demographic characteristics on academic achievement. The findings are intended to provide insights that support evidence-based educational strategies and improve student learning outcomes.
 
-Goal: To characterise how digital device use, access to educational resources, attention fragmentation and sleep behaviours influence student performance, and identify which factors most strongly predict academic achievement. 
+Goal: To investigate the relationships between digital device use, access to educational resources, attention fragmentation and sleep behaviours, and student performance, and identify which factors are the strongest predictors of academic achievement.
 
 | Project | Tools & Libraries | Project Type  | Algorithms | Data Source |
 | --- | --- | --- | --- | --- |
@@ -68,7 +67,7 @@ Student performance is influenced by many interconnected factors that may not fo
 
 ### Project #5: GenAI VERSUS HI - A BATTLE OF CREATIVITY
 
-Business description: As generative AI (genAI) becomes increasingly integrated into our everyday life and workspace, an important question emerges - is AI enhancing human creativity, complementing it, or potentially diminishing our innate creative capabilities? Researchers from the RMIT Centre for Human-AI Information Environments (CHAI) in Melbourne wish to explore the relationship between individuals' creativity and genAI using unsupervised machine learning models. This project will help gain deeper insights into how AI is changing the way people think, create, learn and solve problems — and what we can do to ensure these relationships remains beneficial.
+Business description: As generative AI (GenAI) becomes increasingly integrated into our everyday lives and workplaces, an important question emerges: is AI enhancing human creativity, complementing it or potentially diminishing our innate creative capabilities? Researchers from the RMIT Centre for Human-AI Information Environments (CHAI) in Melbourne aim to explore the relationship between human creativity and GenAI using unsupervised machine learning models. This project seeks to provide deeper insights into how AI is changing the way people think, create, learn and solve problems, and what can be done to ensure these relationships remain beneficial.
 
 Goal: To identify distinct behavioural profiles based on individuals' patterns of AI usage, perceptions, reliance and its perceived influence on their creative abilities.
 
@@ -76,7 +75,7 @@ Goal: To identify distinct behavioural profiles based on individuals' patterns o
 | --- | --- | --- | --- | --- |
 | [GenAI versus HI](https://github.com/mkanki/GenAI_VERSUS_HI.git) | Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn | Unsupervised Machine Learning – Clustering | 	K-means clustering, DBSCAN, HDBSCAN| Synthetic Data|
 
-Project Outcome: The analysis explored whether naturally occurring patterns could be identified across AI usage behaviours, attitudes, reliance and perceptions of creative impact using clustering approaches. Unfortunately, the models did not identify distinct or meaningful clusters within the dataset. The complexity of human behaviour could mean that individuals share characteristics across multiple dimensions, making it difficult to form clear segments. The variables collected, sample size, feature distributions or data collection methods may not provide enough information to distinguish meaningful behavioural profiles. Thus, there is insufficient evidence to support the existence of clear behavioural groups based on relationship with genAI at this time. 
+Project Outcome: This analysis explored whether naturally occurring patterns could be identified across AI usage behaviours, attitudes, reliance on AI and perceptions of its impact on creativity using clustering approaches. However, the models did not identify distinct or meaningful clusters within the dataset. The complexity of human behaviour may mean that individuals share characteristics across multiple dimensions, making it difficult to establish clearly defined behavioural segments. Additionally, the variables collected, sample size, feature distributions and data collection methods may not have provided sufficient information to distinguish meaningful behavioural profiles. Consequently, there is insufficient evidence to support the existence of distinct behavioural groups based on individuals' relationships with GenAI within the current dataset.
 
 <br> <br> 
 
