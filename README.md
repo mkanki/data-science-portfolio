@@ -6,7 +6,7 @@ Disclaimer: These are independent research projects developed for educational an
 
 ### Project #1: DECODING HEART DISEASE PREDICTION: EXPLORING MULTIFACTORIAL RISK FACTORS THROUGH MACHINE LEARNING
 
-Business description: The World Health Organization (WHO) has approached our data science team to investigate the potential of machine learning to improve the early detection of heart disease using both traditional and non-traditional risk factors, including medical records, lifestyle and sleep health, genetic predispositions, and nutrition.
+Business description: The International Heart Health Institute (IHHI) has approached our data science team to investigate the potential of machine learning to improve the early detection of heart disease using both traditional and non-traditional risk factors, including medical records, lifestyle and sleep health, genetic predispositions, and nutrition.
 
 Goal: To evaluate a supervised machine learning model that predicts the likelihood of heart disease based on health and lifestyle indicators, and to assess its viability as an early detection support tool for healthcare professionals.
 
@@ -20,7 +20,7 @@ Project Outcome: A series of classification models were evaluated to investigate
 
 ### Project #2: EARLY DIABETES RISK PREDICTION IN HIGH-BURDEN COUNTRIES: A COMPARATIVE ANALYSIS OF CLASSIFICATION MODELS
 
-Business description: The potential applications of machine learning for the early prediction of diabetes have expanded over the past decade. However, the International Diabetes Federation (IDF) recognises that many existing predictive models have predominantly been developed using data from Western and European populations. To address this population underrepresentation bias, our team of data scientists investigated early diabetes risk prediction across 10 countries with a high burden of diabetes, including India, Brazil, Mexico and Egypt.
+Business description: The potential applications of machine learning for the early prediction of diabetes have expanded over the past decade. However, the Global Diabetes Prevention Alliance (GDPA) recognises that many existing predictive models have predominantly been developed using data from Western and European populations. To address this population underrepresentation bias, our team of data scientists investigated early diabetes risk prediction across 10 countries with a high burden of diabetes, including India, Brazil, Mexico and Egypt.
 
 Goal: To evaluate the performance of different machine learning classification algorithms and a meta-model in predicting diabetes risk across the 10 countries with the highest diabetes burden. Additionally, to investigate a range of traditional and non-traditional risk factors to develop a more inclusive and generalisable approach to predicting diabetes risk and supporting earlier intervention across diverse populations.
 
@@ -38,7 +38,7 @@ Generalisability: Performance [was consistent / varied] across countries, with [
 
 ### Project #3: THE 30-DAY CHALLENGE: UNCOVERING WHO IS AT RISK OF HOSPITAL READMISSION AND WHY
 
-Business description: The Alfred Hospital (Melbourne, Victoria) has approached our data science team to investigate the use of machine learning to predict patient readmission within 30 days of hospital discharge, and to identify which key demographic factors and health indicators are contributing most to readmission.
+Business description: This project investigates the use of machine learning to predict patient readmission within 30 days of hospital discharge, and to identify which key demographic factors and health indicators are contributing most to readmission.
 
 Goal: To optimise a machine learning classification model to predict the risk of hospital readmission within 30 days of discharge and identify the demographic and clinical characteristics associated with a higher risk of readmission.
 
@@ -52,7 +52,7 @@ Project Outcome: Although multiple iterations of supervised classification model
 
 ### Project #4: PREDICTING STUDENT ACADEMIC PERFORMANCE IN THE DIGITAL AGE
 
-Business description: The Australian Curriculum, Assessment and Reporting Authority (ACARA) has requested data science services to investigate the relationship between student performance and a range of demographic, environmental and behavioural factors. Specifically, ACARA aims to explore the influence of access to digital devices and educational resources, attention fragmentation, sleep behaviours and demographic characteristics on academic achievement. The findings are intended to provide insights that support evidence-based educational strategies and improve student learning outcomes.
+Business description: This independent data science project investigates the relationship between student performance and a range of demographic, environmental and behavioural factors. Specifically, the analysis explores the influence of access to digital devices and educational resources, attention fragmentation, sleep behaviours and demographic characteristics on academic achievement. The findings are intended to provide insights that support evidence-based educational strategies and improve student learning outcomes.
 
 Goal: To investigate the relationships between digital device use, access to educational resources, attention fragmentation and sleep behaviours, and student performance, and identify which factors are the strongest predictors of academic achievement.
 
@@ -60,16 +60,13 @@ Goal: To investigate the relationships between digital device use, access to edu
 | --- | --- | --- | --- | --- |
 | [Student Academic Performance](https://github.com/mkanki/STUDENT_ACADEMIC_PERFORMANCE.git) | Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn | Supervised Machine Learning – Regression | Multiple Linear Regression, Random Forest, Boosting  | Synthetic Data|
 
-Project Outcome: 
-Important predictors may not have been captured in the dataset - home life, family factors, friendship, bullying, mental health conditions, Self-reported sleep, screen time and behavioural information may not accurately reflect actual behaviours., Relationships between variables may involve thresholds, interactions or diminishing effects.
-Academic achievement is influenced by factors that are difficult to measure or predict.
-Student performance is influenced by many interconnected factors that may not follow straightforward mathematical relationships.
+Project Outcome: Linear and non-linear models were developed and evaluated, followed by boosting techniques to improve student performance prediction. However, all approaches produced relatively high prediction errors, with none demonstrating sufficient accuracy or reliability for practical application. These findings highlight the complexity of predicting academic achievement, which is influenced by numerous interconnected factors, some of which can be difficult to measure. While demographic, environmental and behavioural variables provide useful insights, important predictors that were not captured within the available dataset, such as home environment, family circumstances, peer relationships and bullying, may also play an important role in shaping student outcomes. Additionally, limitations in self-reported information, particularly regarding sleep patterns, screen time and behavioural habits, may have affected the accuracy and reliability of the available predictors.
 
 <br> <br> 
 
 ### Project #5: GenAI VERSUS HI - A BATTLE OF CREATIVITY
 
-Business description: As generative AI (GenAI) becomes increasingly integrated into our everyday lives and workplaces, an important question emerges: is AI enhancing human creativity, complementing it or potentially diminishing our innate creative capabilities? Researchers from the RMIT Centre for Human-AI Information Environments (CHAI) in Melbourne aim to explore the relationship between human creativity and GenAI using unsupervised machine learning models. This project seeks to provide deeper insights into how AI is changing the way people think, create, learn and solve problems, and what can be done to ensure these relationships remain beneficial.
+Business description: As generative AI (GenAI) becomes increasingly integrated into our everyday lives and workplaces, an important question emerges: is AI enhancing human creativity, complementing it or potentially diminishing our innate creative capabilities? This independent data science project explores the relationship between human creativity and GenAI using unsupervised machine learning models. This project seeks to provide deeper insights into how AI is changing the way people think, create, learn and solve problems, and what can be done to ensure these relationships remain beneficial.
 
 Goal: To identify distinct behavioural profiles based on individuals' patterns of AI usage, perceptions, reliance and its perceived influence on their creative abilities.
 
