@@ -1,5 +1,7 @@
 ## 🧠 Projects: Data Science – Machine learning
 Welcome to my data science portfolio!
+
+Disclaimer: These are independent research projects developed for educational and portfolio purposes. It is not affiliated with, commissioned by or endorsed by any university, research institution or external organisation.
 <br> 
 
 ### Project #1: DECODING HEART DISEASE PREDICTION: EXPLORING MULTIFACTORIAL RISK FACTORS THROUGH MACHINE LEARNING
